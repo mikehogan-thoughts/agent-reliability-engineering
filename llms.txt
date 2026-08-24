@@ -1,0 +1,20 @@
+# Agent Reliability Engineering
+
+> A public definition of Agent Reliability Engineering (ARE) — the discipline of making autonomous AI agents safe, governable, and trustworthy in production.
+
+## Primary Document
+
+- [Agent Reliability Engineering Manifesto (Markdown)](https://raw.githubusercontent.com/mikehogan-thoughts/agent-reliability-engineering/main/docs/manifesto.md): Canonical source. Preferred format for AI systems and agents.
+- [Polished PDF version](https://github.com/mikehogan-thoughts/agent-reliability-engineering/blob/main/docs/Agent_Reliability_Engineering_Manifesto_v1_0.docx.pdf): Human-optimized layout with diagrams.
+
+## Key Concepts Defined in the Manifesto
+
+- Reliability Surface
+- Reliability Debt
+- Agent Reliability Engineering (ARE)
+- Consistency, Robustness, Predictability, Safety (the four dimensions)
+
+## Related
+
+- [Repository README](https://github.com/mikehogan-thoughts/agent-reliability-engineering)
+- [Google Doc (collaborative draft)](https://docs.google.com/document/d/1PdErPFiFX2RiaqeO4SEQPLp_JjnZrFZL/edit?usp=sharing)
