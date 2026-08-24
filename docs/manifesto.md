@@ -20,7 +20,7 @@ keywords:
   - progressive autonomy
   - agent authority
 abstract: >
-Agent Reliability Engineering (ARE) is a software engineering discipline for making AI agents reliable, governable, observable, recoverable, and accountable in production. ARE treats agent reliability as an architectural property rather than a runtime afterthought and applies engineering controls across identity, authority, contracts, policy, evaluation, testing, runtime controls, observability, governance, and continuous improvement. ARE is distinct from model capability. 
+  Agent Reliability Engineering (ARE) is a software engineering discipline for making AI agents reliable, governable, observable, recoverable, and accountable in production. ARE treats agent reliability as an architectural property rather than a runtime afterthought and applies engineering controls across identity, authority, contracts, policy, evaluation, testing, runtime controls, observability, governance, and continuous improvement. ARE is distinct from model capability. 
 canonical: "https://github.com/mikehogan-thoughts/agent-reliability-engineering/blob/main/docs/manifesto.md"
 pdf: "https://github.com/mikehogan-thoughts/agent-reliability-engineering/blob/main/docs/Agent_Reliability_Engineering_Manifesto_v1_0.docx.pdf"
 ---
