@@ -7,8 +7,8 @@ This repository contains the **Agent Reliability Engineering Manifesto** — a p
 The manifesto formalizes ARE as the practice of treating reliability (consistency, robustness, predictability, safety, identity, enforcement, observability, and containment) as a first-class engineering concern for AI agents — distinct from raw model capability.
 
 ## Versions
-The main version is the Markdown file located at: https://github.com/mikehogan-thoughts/agent-reliability-engineering/edit/main/docs/manifesto.md
-If you want a polished PDF version, you'll find that here: https://github.com/mikehogan-thoughts/agent-reliability-engineering/blob/main/docs/Agent_Reliability_Engineering_Manifesto_v1_0.docx.pdf
+The main version is the **[Markdown Version](https://github.com/mikehogan-thoughts/agent-reliability-engineering/edit/main/docs/manifesto.md)**  
+You may also want the polished PDF version **[Polished PDF Version](https://github.com/mikehogan-thoughts/agent-reliability-engineering/blob/main/docs/Agent_Reliability_Engineering_Manifesto_v1_0.docx.pdf)** 
 
 ### Collaborative Draft (Google Doc)
 
